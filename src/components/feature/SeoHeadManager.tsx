@@ -91,7 +91,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Our Croydon Depot | Your Mobile Tyres",
       description:
-        "Visit Your Mobile Tyres at our Croydon depot on 24/7 Mobile Service  -  Croydon, South London & Surrey. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit Your Mobile Tyres at our Croydon depot on 24/7 Mobile Service - Croydon, South London & Surrey. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
         "tyre fitting Croydon depot, tyre shop Croydon, Your Mobile Tyres location, Croydon tyre centre",
       canonical: `${SITE_URL}/locations`,

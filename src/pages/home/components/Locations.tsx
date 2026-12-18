@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 
 const location = {
-  name: "Your Mobile Tyres  -  Croydon",
+  name: "Your Mobile Tyres - Croydon",
   address: "Croydon, South London & Surrey",
   city: "Croydon",
   postcode: "",
@@ -25,7 +25,7 @@ export default function Locations() {
           </h2>
           <p className="text-gray-500 text-sm md:text-base max-w-xl mx-auto leading-relaxed">
             Our fully equipped depot in Croydon, Croydon serving the city and surrounding areas. Visit us or
-            we&apos;ll come to you  -  home, office or roadside.
+            we&apos;ll come to you - home, office or roadside.
           </p>
         </div>
 
